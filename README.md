@@ -177,13 +177,13 @@ We had terabytes of logs across VM environments — impossible to process with s
 ##  8. Sprint Analytics + Jira Automation (SQL + Power BI + API Scripting)
 
 **Context:**  
-PMs wanted visibility into sprint health and backlog severity, but data was scattered across Jira, GitHub, and Slack.
+PMs wanted visibility into sprint health and backlog severity, but data was scattered across Jira, GitLab, and Slack.
 
 **How I did it:**
 
 - Built SQL pipelines to query Jira API data for issue type, cycle time, and velocity metrics.
 - Developed **Power BI dashboards** for sprint tracking and stakeholder reporting.
-- Automated updates via **Python-based API triggers** — syncing Confluence, Slack, and GitHub updates in real time.
+- Automated updates via **Python-based API triggers** — syncing Confluence, Slack, and GitLab updates in real time.
 
 **Result:**  
 Reduced backlog review time and helped product managers reduce sprint overruns by 25%.
